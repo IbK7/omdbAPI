@@ -28,6 +28,7 @@
   flex-direction: column;
   align-items: flex-start;
   justify-content: space-evenly;
+  background-color: white;
 }
 
 .new-csss {
