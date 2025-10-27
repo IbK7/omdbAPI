@@ -1,48 +1,49 @@
 export enum FetchState {
-    DEFAULT = 'DEFAULT',
-    LOADING = 'LOADING',
-    SUCCESS = 'SUCCESS',
-    ERROR = 'ERROR'
+  DEFAULT = "DEFAULT",
+  LOADING = "LOADING",
+  SUCCESS = "SUCCESS",
+  ERROR = "ERROR",
 }
 
 export type MovieData = {
-    Title: string;
-    Year: string;
-    Rated: string;
-    Released: string;
-    Runtime: string;
-    Genre: string;
-    Director: string;
-    Writer: string;
-    Actors: string;
-    Plot: string;
-    Language: string;
-    Country: string;
-    Awards: string;
-    Poster: string;
-    Ratings: {
-      Source?: string;
-      Value?: string;
-    }[];
-    Metascore: string;
-    imdbRating: string;
-    imdbVotes: string;
-    imdbID: string;
-    Type: string;
-    DVD: string;
-    BoxOffice: string;
-    Production: string;
-    Website: string;
-    Season?: string;
-    Episode?:string;
-    seriesId?: string;
-    Response: string;
-}
+  Title: string;
+  Year: string;
+  Rated: string;
+  Released: string;
+  Runtime: string;
+  Genre: string;
+  Director: string;
+  Writer: string;
+  Actors: string;
+  Plot: string;
+  Language: string;
+  Country: string;
+  Awards: string;
+  Poster: string;
+  Ratings: {
+    Source?: string;
+    Value?: string;
+  }[];
+  Metascore: string;
+  imdbRating: string;
+  imdbVotes: string;
+  imdbID: string;
+  Type: string;
+  DVD: string;
+  BoxOffice: string;
+  Production: string;
+  Website: string;
+  Season?: string;
+  Episode?: string;
+  seriesId?: string;
+  Response: string;
+  blahblah?: string;
+};
 
 export type SearchData = {
   Title: string;
-  Year: string; 
+  Year: string;
   imdbID: string;
   Type: string;
   Poster: string;
-}
+};
